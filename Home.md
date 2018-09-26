@@ -1,15 +1,15 @@
 ![logo](https://github.com/Pokies1550/Tablas/blob/master/imagenes/logo.jpg)
 
-Integrantes: 
-•	Ismael Illan Bañuelos 
-•	Elda Yunery López Castañeda
-•	Raymundo Gutiérrez Tello
-Materia: Desarrollo e Implementación de Sistemas de Información
-Carrera: Informática
-Semestre: Quinto, Semestre
-Fecha: 20/09/2018.
+**Integrantes:** 
+1. Ismael Illan Bañuelos 
+1. Elda Yunery López Castañeda
+1. Raymundo Gutiérrez Tello
+**Materia:** Desarrollo e Implementación de Sistemas de Información
+**Carrera:** Informática
+**Semestre:** Quinto, Semestre
+**Fecha:** 20/09/2018.
  
-Definición del problema.
+**Definición del problema.**
 La empresa “Ventadb” requiere una solución para una mejor administración de sus empleados, compras y ventas de productos. La empresa se encarga de vender productos de abarrotes y los empleados se encargan de administras el sistema y de ayudar a los clientes con sus compras.
 Objetivos de la aplicación
 La aplicación ayuda a los empleados con la administración de la empresa y el manejo de los productos
