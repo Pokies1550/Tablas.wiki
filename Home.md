@@ -1,5 +1,6 @@
 <center>
-![Logo](https://github.com/Pokies1550/Tablas/blob/master/imagenes/logo.jpg)
+
+![logo](https://github.com/Pokies1550/Tablas/blob/master/imagenes/logo.jpg?raw=true)
 
 **Integrantes:** 
 1. Ismael Illan Bañuelos 
