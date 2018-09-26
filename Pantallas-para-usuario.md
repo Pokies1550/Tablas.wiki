@@ -10,3 +10,12 @@ Pantalla donde se registra el empleado con los siguientes datos: Id, Username, N
 
 CALL sp_usuario_nuevo('Yahelito', 'Yahel Gerardo',
 'hola123', 2, 'muysecreto');
+
+**Modificar Usuario**
+
+
+![UsModificar](https://github.com/Pokies1550/Tablas/blob/master/imagenes/UsModificar.JPG?raw=true)
+
+**Descripción**
+
+
