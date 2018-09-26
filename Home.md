@@ -1,4 +1,4 @@
-![logo](https://github.com/Pokies1550/Tablas/blob/master/imagenes/logo.jpg)
+<center>![logo](https://github.com/Pokies1550/Tablas/blob/master/imagenes/logo.jpg)
 
 **Integrantes:** 
 1. Ismael Illan Bañuelos 
@@ -12,7 +12,7 @@
 **Semestre:** Quinto, Semestre
 
 **Fecha:** 20/09/2018.
-
+</center>
  
 **Definición del problema.**
 La empresa “Ventadb” requiere una solución para una mejor administración de sus empleados, compras y ventas de productos. La empresa se encarga de vender productos de abarrotes y los empleados se encargan de administras el sistema y de ayudar a los clientes con sus compras.
