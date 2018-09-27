@@ -2,6 +2,8 @@
 
 ![Agregar](https://github.com/Pokies1550/Tablas/blob/master/imagenes/CjAgregar.JPG?raw=true)
 
+(Figura 1)
+
 ****Descripción****
 
 Pantalla donde se guarda toda información referente al movimiento de la caja, se muestra 
@@ -12,11 +14,17 @@ Pantalla donde se guarda toda información referente al movimiento de la caja, s
 1. Apertura
 1. Cierre
 
+Como se muestra en la figura 1
+
+
 ****Sentencia****
-Se ingresa en el parámetro el Id, de la caja que se desea eliminar, un ejemplo es la caja que tiene el numero 2.
 
-CALL sp_cajas_eliminar(2);
+CALL sp_cajas_nuevo('1200',1,'8:00','20:00');
 
+1. Anexar cantidad: 1200. 
+1. Estado: 1 (1=Cerrado, 2=abierto).
+1. Hora entrada a la caja: 8:00.
+1. Hora salida de la caja: 20:00.
 
 ****Buscar****
 
@@ -25,11 +33,14 @@ CALL sp_cajas_eliminar(2);
 
 **Descripción**
 
-Pantalla 
+Ventana que funciona para buscar la caja mediante su Id.
+
 
 **Sentencia**
 
+Se ingresa en el parámetro el Id de la caja que desea buscar, en este ejemplo el parámetro es 1 por que se desea hacer cambios de la caja numero 1.
 
+CALL sp_cajas_existe(1)
 
 **Eliminar**
 
