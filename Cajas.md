@@ -10,3 +10,10 @@ Cantidad
 Estado
 Apertura
 Cierre
+
+**Sentencia**
+
+
+
+**Buscar**
+
