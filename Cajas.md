@@ -31,3 +31,14 @@ Pantalla
 **Eliminar**
 
 
+![Eliminar](https://github.com/Pokies1550/Tablas/blob/master/imagenes/CjEliminar.JPG?raw=true)
+
+**Descripción**
+
+
+**Sentencia**
+
+
+
+
+
