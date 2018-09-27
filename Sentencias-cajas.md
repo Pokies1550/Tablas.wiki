@@ -2,7 +2,6 @@
 
 CALL sp_cajas_eliminar(2);
 
-
 //Se ingresa en el paramento el id de la caja que deseas buscar
 
 CALL sp_cajas_existe(1);
