@@ -6,11 +6,17 @@
 1. Elda Yunery López Castañeda
 1. Raymundo Gutiérrez Tello
 
+**Proyecto:** Ventadb
+
 **Materia:** Desarrollo e Implementación de Sistemas de Información
 
 **Carrera:** Informática
 
 **Semestre:** Quinto, Semestre
+
+**Docente:** Cobian Hermosillo Jose Luis
+
+
 
 
 
