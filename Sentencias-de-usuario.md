@@ -1,39 +1,39 @@
-/*Se ingresa el id del usuario que deseas eliminar*/
+_/*Se ingresa el id del usuario que deseas eliminar*/_
 
-CALL sp_usuario_eliminar(2);
+**CALL sp_usuario_eliminar(2);**
 
-CALL sp_usuario_existe(coby, hola, muy_secreto);
+**CALL sp_usuario_existe(coby, hola, muy_secreto);**
 
-/*Si se ingresa el el parámetro "0" se imprime los datos según su id
+_/*Si se ingresa el el parámetro "0" se imprime los datos según su id_
 
-Si se ingresa el el parámetro "1" se imprime los datos según su nombre de forma ascendente
+_Si se ingresa el el parámetro "1" se imprime los datos según su nombre de forma ascendente_
 
-Si se ingresa el el parámetro "2" se imprime los datos según su nombre descendente*/
+_Si se ingresa el el parámetro "2" se imprime los datos según su nombre descendente*/_
 
-Call sp_usuario_lista(1);
+**Call sp_usuario_lista(1);**
 
-/*Se ingresa en el primer parámetro el id que deseas modificar
+_/*Se ingresa en el primer parámetro el id que deseas modificar_
 
-Se ingresa en el segundo parámetro el nombre de usuario que deseas modificar
+_Se ingresa en el segundo parámetro el nombre de usuario que deseas modificar_
 
-Se ingresa en el tercero parámetro el nombre que deseas modificar
+_Se ingresa en el tercero parámetro el nombre que deseas modificar_
 
-Se ingresa en el cuarto parámetro la contraseña que deseas modificar
+_Se ingresa en el cuarto parámetro la contraseña que deseas modificar_
 
-Se ingresa en el quinto parámetro el rol que deseas modificar
+_Se ingresa en el quinto parámetro el rol que deseas modificar_
 
-Se ingresa en el sexto parámetro al crepitación que deseas modificar*/
+_Se ingresa en el sexto parámetro al crepitación que deseas modificar*/_
 
-CALL sp_usuario_modificar(4,'ILLAN', 'Ismael', 'hola123', 2 , 'muysecreto');
+**CALL sp_usuario_modificar(4,'ILLAN', 'Ismael', 'hola123', 2 , 'muysecreto');**
 
-/*Se ingresa en el primer parámetro el nombre de usuario que deseas que tenga el usuario
+_/*Se ingresa en el primer parámetro el nombre de usuario que deseas que tenga el usuario_
 
-Se ingresa en el segundo parámetro el nombre que deseas tenga el usuario
+_Se ingresa en el segundo parámetro el nombre que deseas tenga el usuario_
 
-Se ingresa en el tercero parámetro la contraseña que tenga el usuario
+_Se ingresa en el tercero parámetro la contraseña que tenga el usuario_
 
-Se ingresa en el cuarto parámetro el rol que deseas que tenga el usuario
+_Se ingresa en el cuarto parámetro el rol que deseas que tenga el usuario_
 
-Se ingresa en el quinto parámetro al crepitación que tengac el usuario*/
+_Se ingresa en el quinto parámetro al crepitación que tengac el usuario*/_
 
-CALL sp_usuario_nuevo('ILLAN', 'Ismael', 'hola123', 2 , 'muysecreto');
+**CALL sp_usuario_nuevo('ILLAN', 'Ismael', 'hola123', 2 , 'muysecreto');**
