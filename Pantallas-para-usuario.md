@@ -11,11 +11,35 @@ Pantalla donde se registra el empleado con los siguientes datos: Id, Username, N
 CALL sp_usuario_nuevo('Yahelito', 'Yahel Gerardo',
 'hola123', 2, 'muysecreto');
 
+Id: 'Yahelito'
+
+Username: 'Yahel Gerardo'
+
+Nombre: 'Hola123'
+
+Password: '2'
+
+Rol: 'muysecreto'
+
+
 **Modificar Usuario**
 
 
 ![UsModificar](https://github.com/Pokies1550/Tablas/blob/master/imagenes/UsModificar.JPG?raw=true)
 
 **Descripción**
+
+Pantalla donde se pueden hacer cambios de: Nombre de usuario, Nombre, Contraseña y Rol.
+
+Para generar el cambio, se ingresa Id, presionas el botón buscar para hacer cambios necesarios.
+
+El botón **Aceptar** guarda los cambios ya realizados. 
+
+**Sentencia**
+
+
+
+
+
 
 
