@@ -1,39 +1,39 @@
-/*Se ingresa en el parámetro el id de la caja que deseas eliminar*/
+_/*Se ingresa en el parámetro el id de la caja que deseas eliminar*/_
 
-CALL sp_cajas_eliminar(2);
+**CALL sp_cajas_eliminar(2);**
 
-/*Se ingresa en el paramento el id de la caja que deseas buscar*/
+_/*Se ingresa en el paramento el id de la caja que deseas buscar*/_
 
-CALL sp_cajas_existe(1);
+**CALL sp_cajas_existe(1);**
 
-/*Si ingresas en el parámetro "0" se ordenaran por modo ascendente según su id
+_/*Si ingresas en el parámetro "0" se ordenaran por modo ascendente según su id_
 
-Si ingresas en el parámetro "1" se ordenaran por modo descendente según su id
+_Si ingresas en el parámetro "1" se ordenaran por modo descendente según su id_
 
-Si ingresas en el parámetro "2" se ordenaran por modo ascendente según su cantidad
+_Si ingresas en el parámetro "2" se ordenaran por modo ascendente según su cantidad_
 
-Si ingresas en el parámetro "3" se ordenaran por modo descendente  según su cantidad*/
+_Si ingresas en el parámetro "3" se ordenaran por modo descendente  según su cantidad*/_
 
-Call sp_cajas_lista(1);
+**Call sp_cajas_lista(1);**
 
-/* El primer parámetro es para modificar el id
+_/* El primer parámetro es para modificar el id_
 
-El segundo parámetro es para modificar la cantidad
+_El segundo parámetro es para modificar la cantidad_
 
-El tercero parámetro es para modificar el estado (1=cerrado, 2 =abierto)
+_El tercero parámetro es para modificar el estado (1=cerrado, 2 =abierto)_
 
-El cuarto parámetro es para modificar la hora de apertura
+_El cuarto parámetro es para modificar la hora de apertura_
 
-El quinto parámetro es para modificar la hora de cierre*/
+_El quinto parámetro es para modificar la hora de cierre*/_
 
-CALL sp_cajas_modificar(0 ,'1200', 1 , '8:00', '20:00');
+**CALL sp_cajas_modificar(0 ,'1200', 1 , '8:00', '20:00');**
 
-/* El primer parámetro es para modificar la cantidad
+_/* El primer parámetro es para modificar la cantidad_
 
-El segundo parámetro es para modificar el estado (1=cerrado, 2 =abierto)
+_El segundo parámetro es para modificar el estado (1=cerrado, 2 =abierto)_
 
-El tercero parámetro es para modificar la hora de apertura
+_El tercero parámetro es para modificar la hora de apertura_
 
-El cuarto parámetro es para modificar la hora de cierre */ 
+_El cuarto parámetro es para modificar la hora de cierre */ _
 
-CALL sp_cajas_nuevo('1200', 1 , '8:00', '20:00');
+**CALL sp_cajas_nuevo('1200', 1 , '8:00', '20:00');**
