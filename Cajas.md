@@ -12,9 +12,10 @@ Pantalla donde se guarda toda información referente al movimiento de la caja, s
 1. Apertura
 1. Cierre
 
-
 ****Sentencia****
+Se ingresa en el parámetro el Id, de la caja que se desea eliminar, un ejemplo es la caja que tiene el numero 2.
 
+CALL sp_cajas_eliminar(2);
 
 
 ****Buscar****
@@ -42,7 +43,15 @@ Pantalla
 
 **Modificar**
 
+![Modificar](https://github.com/Pokies1550/Tablas/blob/master/imagenes/CjModificar.JPG?raw=true)
 
+**Descripción**
+
+En esta ventana se realizan cambios de la caja, para hacer estos cambios se hacen a través de su Id, se elige el botón buscar y posteriormente se corrige el campo.
+
+ El botón modificar registra los cambios.
+
+**Sentencia**
 
 
 
