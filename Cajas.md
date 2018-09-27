@@ -17,3 +17,17 @@ Cierre
 
 **Buscar**
 
+
+![Buscar](https://github.com/Pokies1550/Tablas/blob/master/imagenes/CjBuscar.JPG?raw=true)
+
+**Descripción**
+
+Pantalla 
+
+**Sentencia**
+
+
+
+**Eliminar**
+
+
