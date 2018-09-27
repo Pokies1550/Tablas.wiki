@@ -1,21 +1,23 @@
-**Requerimientos**
+****Requerimientos****
 
 ![Agregar](https://github.com/Pokies1550/Tablas/blob/master/imagenes/CjAgregar.JPG?raw=true)
 
-**Descripción**
+****Descripción****
 
 Pantalla donde se guarda toda información referente al movimiento de la caja, se muestra 
-Idcaja
-Cantidad
-Estado
-Apertura
-Cierre
 
-**Sentencia**
-
+1. Idcaja
+1. Cantidad
+1. Estado
+1. Apertura
+1. Cierre
 
 
-**Buscar**
+****Sentencia****
+
+
+
+****Buscar****
 
 
 ![Buscar](https://github.com/Pokies1550/Tablas/blob/master/imagenes/CjBuscar.JPG?raw=true)
@@ -37,6 +39,8 @@ Pantalla
 
 
 **Sentencia**
+
+**Modificar**
 
 
 
