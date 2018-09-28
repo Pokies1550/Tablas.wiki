@@ -33,7 +33,7 @@ CALL sp_cajas_nuevo('1200',1,'8:00','20:00');
 
 **Descripción**
 
-Ventana que funciona para buscar la caja mediante su Id.
+Si se desea buscar el movimiento que se hizo tal dia en especifico, de cualquier caja se buscara mediante su Id.
 
 
 **Sentencia**
