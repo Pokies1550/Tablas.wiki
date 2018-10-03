@@ -35,7 +35,16 @@ Para generar el cambio, se ingresa Id, presionas el botón buscar para hacer cam
 
 El botón **Aceptar** guarda los cambios ya realizados. 
 
+Para el rol tenemos 2 opciones:
+1-Administrador
+2-Empleado
+
 **Sentencia**
+CALL sp_usuario_modificar(4,'ILLAN','Ismael','hola123',2,'muysecreto');
+
+Parámetros
+
+
 
 
 
