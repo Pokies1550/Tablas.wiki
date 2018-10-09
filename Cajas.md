@@ -42,16 +42,6 @@ Se ingresa en el parámetro el Id de la caja que desea buscar, en este ejemplo e
 
 CALL sp_cajas_existe(1)
 
-**Eliminar**
-
-
-![Eliminar](https://github.com/Pokies1550/Tablas/blob/master/imagenes/CjEliminar.JPG?raw=true)
-
-**Descripción**
-
-
-**Sentencia**
-
 **Modificar**
 
 ![Modificar](https://github.com/Pokies1550/Tablas/blob/master/imagenes/CjModificar.JPG?raw=true)
