@@ -42,8 +42,13 @@ Para el rol tenemos 2 opciones:
 **Sentencia**
 CALL sp_usuario_modificar(4,'ILLAN','Ismael','hola123',2,'muysecreto');
 
-Parámetros
+Nombre que se desea que tenga el usuario: ILLAN.
 
+Nombre del usuario: Ismael.
+
+Password: hola123.
+
+Rol: 2.
 
 
 
