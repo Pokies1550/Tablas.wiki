@@ -54,5 +54,10 @@ En esta ventana se realizan cambios de la caja, para hacer estos cambios se hace
 
 **Sentencia**
 
-
+CALL sp_cajas_modificar(0,'1200', 1, '8:00', '20:00');
+Modificar el id: 0
+Primer parámetro modificar cantidad:1200
+Segundo parámetro modificar estado (1=cerrado, 2=abierto)
+Tercer parámetro modificar hora de apertura: 8:00
+Cuarto parámetro modificar hora de cierre: 20:00 
 
