@@ -8,8 +8,7 @@ Pantalla donde se registra el empleado con los siguientes datos: Id, Username, N
 
 **Sentencia**
 
-CALL sp_usuario_nuevo('Yahelito', 'Yahel Gerardo',
-'hola123', 2, 'muysecreto');
+CALL sp_usuario_nuevo('Yahelito', 'Yahel Gerardo','hola123', 2, 'muysecreto');
 
 Id: 'Yahelito'
 
@@ -54,11 +53,19 @@ Rol: 2.
 
 **Buscar**
 
+![Buscar](https://github.com/Pokies1550/Tablas/blob/master/imagenes/UsBuscar.JPG?raw=true)
+
 **Descripción**
+
+La función de la pantalla es que busca al usuario por su Id, ya sea administrador o empleado.
 
 **Sentencia**
 
+CALL sp_usuario_existe(coby, hola, muy_secreto)
+
+
 **Mostrar**
+
 ![Mostrar](https://github.com/Pokies1550/Tablas/blob/master/imagenes/UsMostrar.JPG?raw=true)
 
 **Descripción**
