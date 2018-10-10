@@ -78,13 +78,16 @@ Encriptación: muy secreto
 
 Esta pantalla nos muestra en un listado todos los empleados que tenemos en nuestra base de datos, empezando por su Id, número único de cada empleado, así nos se nos muestra su nombre, y el rol que es muy importante ya que nos dice si es empleado de la tienda o es administrador.
 
+En el parámetro de la lista se puede ingresar 3 valores distintos 0, 1, 2.
+
+0 te imprime los valores de la lista de forma ascendente según su Id.
+
+1 te imprime los valores de la lista según su Username, su nombre de usuario de forma ascendente.
+
+2 te imprime los valores de la lista según su Username, su nombre de usuario de forma descendente.
+
 **Sentencia**
 
 CALL sp_usuario_lista(1)
 
-Id que se desea mostrar: 1
-
-
-
-
-
+Parámetro 1: La lista se mostrará de forma ascendente según su Username.
