@@ -63,6 +63,12 @@ La función de la pantalla es que busca al usuario por su Id, ya sea administrad
 
 CALL sp_usuario_existe(coby, hola, muy_secreto)
 
+Nombre de usuario: coby
+
+Contraseña: hola
+
+Encriptación: muy secreto
+
 
 **Mostrar**
 
