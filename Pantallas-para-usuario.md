@@ -54,7 +54,22 @@ Rol: 2.
 
 **Buscar**
 
+**Descripción**
 
+**Sentencia**
+
+**Mostrar**
+![Mostrar](https://github.com/Pokies1550/Tablas/blob/master/imagenes/UsMostrar.JPG?raw=true)
+
+**Descripción**
+
+Esta pantalla nos muestra en un listado todos los empleados que tenemos en nuestra base de datos, empezando por su Id, número único de cada empleado, así nos se nos muestra su nombre, y el rol que es muy importante ya que nos dice si es empleado de la tienda o es administrador.
+
+**Sentencia**
+
+CALL sp_usuario_lista(1)
+
+Id que se desea mostrar: 1
 
 
 
