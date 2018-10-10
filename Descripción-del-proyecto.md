@@ -1,2 +1,2 @@
 _**Descripción del problema**_
-La empresa "Ventadb" requiere una solución
+La empresa "Ventadb" requiere una solución en una base de datos para una tienda de abarrotes pequeña donde se venden productos, donde se registran las ventas que se tienen al final del día, al terminar el dia se lleva un conteo en las cajas donde en cada caja se tiene una entrada y cierre de caja, de los empleados también se debe de llevar un control, en especifico, donde para saber de que empleado se habla por eso existe un Id, que es un registro único. 
