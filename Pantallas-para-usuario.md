@@ -2,9 +2,13 @@
 
 ![Usagregar](https://github.com/Pokies1550/Tablas/blob/master/imagenes/UsAgregar.JPG?raw=true)
 
+Figura (1)
+
 **Descripción**
 
 Pantalla donde se registra el empleado con los siguientes datos: Id, Username, Nombre, Password, Rol.
+
+El botón 
 
 **Sentencia**
 
